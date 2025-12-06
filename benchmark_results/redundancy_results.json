@@ -1,0 +1,22 @@
+{
+  "10": {
+    "majority": 0.912,
+    "bias_corrected": 0.996
+  },
+  "5": {
+    "majority": 0.752,
+    "bias_corrected": 0.994
+  },
+  "3": {
+    "majority": 0.7,
+    "bias_corrected": 0.976
+  },
+  "2": {
+    "majority": 0.654,
+    "bias_corrected": 0.926
+  },
+  "1": {
+    "majority": 0.684,
+    "bias_corrected": 0.684
+  }
+}
